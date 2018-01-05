@@ -12,7 +12,7 @@
 * [install_plone_buildout.ps1](https://github.com/plone/WinPloneInstaller/wiki/install_plone_buildout.ps1)
 * [log.ps1](https://github.com/plone/WinPloneInstaller/wiki/log.ps1)
 ### Bash scripts bundled in final product (/bash)
-* [plone.sh](https://github.com/plone/WinPloneInstaller/wiki/plone.sh)
+* [install_plone.sh](https://github.com/plone/WinPloneInstaller/wiki/install_plone.sh)
 ### Other project PowerShell scripts
 * [build.ps1](https://github.com/plone/WinPloneInstaller/wiki/build.ps1)
 * [freshwin10.ps1](https://github.com/plone/WinPloneInstaller/wiki/freshwin10.ps1)
