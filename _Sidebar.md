@@ -5,7 +5,7 @@
 * [WinPloneInstaller.py](https://github.com/plone/WinPloneInstaller/wiki/WinPloneInstaller.py)
 ### PowerShell scripts bundled in final product (/PS)
 * [get_build_number.ps1](https://github.com/plone/WinPloneInstaller/wiki/get_build_number.ps1)
-* [enable_wsl.ps1](https://github.com/plone/WinPloneInstaller/wiki/enable_wsl.ps1)
+* [check_wsl.ps1](https://github.com/plone/WinPloneInstaller/wiki/check_wsl.ps1)
 * [install_wsl.ps1](https://github.com/plone/WinPloneInstaller/wiki/install_wsl.ps1)
 * [install_plone_wsl.ps1](https://github.com/plone/WinPloneInstaller/wiki/install_plone_wsl.ps1)
 * [install_choco.ps1](https://github.com/plone/WinPloneInstaller/wiki/install_choco.ps1)
